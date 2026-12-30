@@ -11,7 +11,7 @@ The 27 runs use the shared capture-grouped fold map and seeds 464–466. DeepNet
 
 The [grouped results](summary_grouped.csv) report mean and sample standard deviation. The [per-seed results](summary_by_seed.csv) and [paired deltas](paired_deltas.json) give the individual measurements. The [class support table](class_support.csv) identifies the nine minority classes and the counts in each fold. Each model directory contains the per-class scores, best validation epoch, epoch history and selected weights from every run.
 
-The [progress report](../../deliverable/progress_report.pdf) describes the training protocol, results and limitations. The historical locked test remains documented with the [original grouped study](../final-study/README.md).
+The [progress report](../../report/progress_report.tex) describes the training protocol, results and limitations. The historical locked test remains documented with the [original grouped study](../final-study/README.md).
 
 ## Reproduce
 

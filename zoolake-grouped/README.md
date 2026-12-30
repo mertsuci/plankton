@@ -2,7 +2,7 @@
 
 Bilkent University · CS 464 Machine Learning
 
-The team reports that the TA requested ZooLake after submission of the [Galaxy10 DECaLS proposal](references/SUBMITTED_GALAXY10_PROPOSAL.pdf). ZooLake is the current implementation target. See [research decisions and TA questions](DECISIONS.md).
+The team reports that the TA requested ZooLake after submission of the Galaxy10 DECaLS proposal. ZooLake is the current implementation target. See [research decisions and TA questions](DECISIONS.md).
 
 ## Completion experiments
 
@@ -25,7 +25,7 @@ This section records the original grouped run. A follow-up freezes the actual gr
 
 The result uses one **full-training, no-augmentation, single-view** logistic regression run with seed 464. The progress report uses the validation fold. Final-test scores are reserved until model and inference settings are frozen.
 
-- [Progress report PDF](deliverable/progress_report.pdf) and [editable LaTeX source](report/progress_report.tex)
+- [Progress report source (LaTeX)](report/progress_report.tex)
 - [Audit summary](results/audit.md) and [split summary](results/split_summary.md)
 - [Validation metrics](results/metrics.json), [F1 by class with support](results/per_class_f1.png), and [run provenance](results/run.json)
 
@@ -153,7 +153,7 @@ EfficientNet-B0 downloads its ImageNet weights on the first run unless they are 
 
 ## Report source
 
-The [29 November progress report](deliverable/progress_report.pdf) includes the shared-fold studies, the meeting results, the scratch CNN v2 runs, and the DeepNet and EfficientNetV2-S validation experiments. Its editable [LaTeX source](report/progress_report.tex) uses the [checked-in figures](report/progress_figures/).
+The [29 November progress report](report/progress_report.tex) includes the shared-fold studies, the meeting results, the scratch CNN v2 runs, and the DeepNet and EfficientNetV2-S validation experiments. Its editable [LaTeX source](report/progress_report.tex) uses the [checked-in figures](report/progress_figures/).
 
 ```bash
 cd report

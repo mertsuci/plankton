@@ -6,7 +6,7 @@
 
 | Item | Decision and evidence |
 | --- | --- |
-| Submitted proposal | The [submitted one-page proposal](references/SUBMITTED_GALAXY10_PROPOSAL.pdf) confirms the original Galaxy10 DECaLS target. It also documents the nested fractions, matched D4 experiments, proposed model families, and evaluation metrics that inform the ZooLake study. The progress report uses the four names and student numbers from this PDF. |
+| Submitted proposal | The submitted one-page proposal confirms the original Galaxy10 DECaLS target. It also documents the nested fractions, matched D4 experiments, proposed model families, and evaluation metrics that inform the ZooLake study. The progress report uses the four names and student numbers from this PDF. |
 | TA feedback | The team reports that the TA requested ZooLake. The original message was unavailable. The working implementation and progress report use ZooLake. |
 | Dataset | The original Eawag archive was downloaded and audited. Its SHA-256, citation and layout are in [ZOOLAKE_DATASET_NOTES.md](ZOOLAKE_DATASET_NOTES.md). |
 | Research question | How does macro-F1 change as the labeled training budget shrinks, and what do D4 training augmentation and eight-view inference contribute at a fixed budget? |

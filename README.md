@@ -32,9 +32,9 @@ The grouped study uses 12,556 training, 2,690 validation and 2,691 holdout image
 
 ## Earlier work
 
-[Deniz's shared-fold results](zoolake-grouped/results/deniz-common/README.md) compare morphology features in LR, SVM and XGBoost and show Grad-CAM examples for a separate EfficientNet-B0 validation run. The [TA's written feedback](zoolake-grouped/references/TA_DATASET_FEEDBACK.md) explains the change of dataset.
+[Deniz's shared-fold results](zoolake-grouped/results/deniz-common/README.md) compare morphology features in LR, SVM and XGBoost and show Grad-CAM examples for a separate EfficientNet-B0 validation run.
 
-- [Updated progress report](zoolake-grouped/deliverable/progress_report.pdf) and [LaTeX source](zoolake-grouped/report/progress_report.tex)
+- [Progress report source (LaTeX)](zoolake-grouped/report/progress_report.tex)
 - [Scratch CNN v2](zoolake-grouped/artifacts/scratch-v2-final/README.md) and its 24 validation runs
 - [DeepNet and EfficientNetV2-S](zoolake-grouped/results/imbalance/README.md) with class-weighting results, checkpoints and reproduction commands
 
