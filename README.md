@@ -1,8 +1,28 @@
-# CS 464 · Sample-Efficient and Rotation-Robust Plankton Classification on ZooLake
+# Plankton Image Classification on ZooLake
 
-Bilkent University · CS 464 Machine Learning · Kerem Emre Bayrak, Deniz Can Yoldaş, Mehmet Mert Suci, Osman Kaan Kasap
+**Sample-efficient and rotation-robust classification of 35 plankton classes**, comparing classical models on morphology features, CNNs trained from scratch and fine-tuned EfficientNet.
 
-The TA asked us to continue with ZooLake instead of the Galaxy10 DECaLS dataset in our proposal.
+> Course team project for **CS 464 – Introduction to Machine Learning** at Bilkent University (Fall 2026).
+> Team: Kerem Emre Bayrak, Deniz Can Yoldaş, Mehmet Mert Suci, Osman Kaan Kasap.
+
+![EfficientNet-B0 learning curves](zoolake-grouped/results/completion/learning_curves.png)
+
+## Holdout results (2,691 images)
+
+| Model | Macro-F1 | Accuracy |
+| --- | ---: | ---: |
+| Logistic regression with morphology features | 0.6336 | 82.16% |
+| Scratch CNN v2 | 0.6361 | 78.78% |
+| DeepNet | 0.6245 | 80.86% |
+| EfficientNet-B0, test-time augmentation | **0.7800** | **90.00%** |
+
+**Stack:** Python · PyTorch · scikit-learn · XGBoost · OpenCV · Matplotlib
+
+## My part (Mehmet Mert Suci)
+
+From the commit history: the grouped ZooLake study with its locked holdout evaluation, the frozen fold map shared by the team, the three-seed EfficientNet validation and the progress report.
+
+The dataset is [ZooLake](https://doi.org/10.3389/fmicb.2021.746297) (Kyathanahally et al., Eawag, CC BY 4.0). The raw images are not included in this repository. The TA asked us to continue with ZooLake instead of the Galaxy10 DECaLS dataset in our proposal.
 
 ## Current results
 
